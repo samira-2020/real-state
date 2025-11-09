@@ -1,0 +1,46 @@
+/*  
+@media screen and (max-width: 576px) { 
+    .container{
+        margin: 0;
+        padding: 0;
+       
+            }
+ }
+@media screen and   (min-width: 576px) { 
+    .container{
+        margin: 0;
+        padding: 0;
+       
+            }
+ }
+
+
+@media screen and (min-width: 768px) { 
+    .container{
+        margin:0 147px ;
+        padding:0 16px ;
+
+    }
+ }
+
+@media screen and (min-width: 992px) { 
+    
+ } 
+ */
+ @media screen and (max-width: 768px) { 
+    .container{
+        margin-right: 10px ;
+        margin-left: 10px ;
+        padding:0  ;
+    }
+    
+.header-title h2{
+    font-size: 54px;
+}
+.header-top{
+    display: none;  
+}
+.header-middle nav,.header-middle button{
+    display: none;
+}
+ }
